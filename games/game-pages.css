@@ -153,3 +153,4 @@ html[data-lang="zh-TW"] [data-locale="zh-TW"]{display:revert!important}
 
 .promo-gallery-six{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media(max-width:900px){.promo-gallery-six{grid-template-columns:repeat(2,minmax(0,1fr))}}
+a.bloom-play{text-decoration:none;cursor:pointer}a.bloom-play:hover{filter:brightness(1.1)}
